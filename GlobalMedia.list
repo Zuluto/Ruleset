@@ -1,17 +1,15 @@
-# > YouTubeMusic
 USER-AGENT,com.google.ios.youtubemusic*
 USER-AGENT,YouTubeMusic*
-# > YouTube
 USER-AGENT,com.google.ios.youtube*
 USER-AGENT,YouTube*
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN,youtubei.googleapis.com
 DOMAIN,yt3.ggpht.com
-# > Misc Website
-DOMAIN-SUFFIX,casetify.com
 DOMAIN-SUFFIX,xboxlive.com
-DOMAIN-SUFFIX,mircosoft.com
 DOMAIN-SUFFIX,gamepass.com
+DOMAIN-SUFFIX,casetify.com
 DOMAIN,tu.totheglory.im
